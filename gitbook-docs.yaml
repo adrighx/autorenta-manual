@@ -1,5 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
+  title: AutoRenta
   structure:
     - type: space
       key: manual
